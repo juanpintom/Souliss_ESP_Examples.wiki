@@ -13,7 +13,7 @@ multiple URLs, separating them with commas.
 •Open Boards Manager from Tools > Board menu and install esp8266 platform (and don't forget to select your ESP8266 board from Tools > Board menu after installation).
 
 Once done, install manually (not from the library manager) souliss friariello-porting
-
+Note: You can download the library directly from Arduino IDE. (TODO - Explanation)
 
 https://github.com/souliss/souliss/archive/friariello.zip
 
