@@ -12,10 +12,14 @@ multiple URLs, separating them with commas.
 
 •Open Boards Manager from Tools > Board menu and install esp8266 platform (and don't forget to select your ESP8266 board from Tools > Board menu after installation).
 
-Once done, install manually (not from the library manager) souliss friariello-porting
-Note: You can download the library directly from Arduino IDE. (TODO - Explanation)
+•Install the Souliss library on Library Manager of Arduino IDE
 
-https://github.com/souliss/souliss/archive/friariello.zip
+•Load Helloworld example from Souliss:
+[e01_Hello_ESP8266.ino](https://github.com/souliss/souliss/blob/friariello/examples/WiFi/e01_Hello_ESP8266/e01_Hello_ESP8266.ino)
+
+(OLD)Once done, install manually (not from the library manager) souliss friariello-porting
+Note: You can download the library directly from Arduino IDE. (TODO - Explanation)
+https://github.com/souliss/souliss/archive/friariello.zip (/OLD)
 
 -------------------------------------------------------------------------------------------
 
@@ -23,7 +27,7 @@ This page is very usefull, most of the info explained here is related to the rea
 
 https://github.com/esp8266/Arduino
 
- 
+
 
 To use this integration and examples you need to download some libraries.
 
