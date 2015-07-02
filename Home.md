@@ -17,6 +17,8 @@ multiple URLs, separating them with commas.
 •Load Helloworld example from Souliss:
 [e01_Hello_ESP8266.ino](https://github.com/souliss/souliss/blob/friariello/examples/WiFi/e01_Hello_ESP8266/e01_Hello_ESP8266.ino)
 
+•NEW! Now we have an alternative Wifi Configuration: [Example WifiManager Helloworld](https://github.com/juanpintom/Souliss_ESP_Examples/blob/master/E00_Helloworld_WiFiManager)
+
 (OLD)Once done, install manually (not from the library manager) souliss friariello-porting
 Note: You can download the library directly from Arduino IDE. (TODO - Explanation)
 https://github.com/souliss/souliss/archive/friariello.zip (/OLD)
