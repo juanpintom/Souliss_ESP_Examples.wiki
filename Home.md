@@ -81,14 +81,14 @@ Enter https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager
 •Load this sketch to the Attiny:
 Sketch Attiny:  https://github.com/juanpintom/Souliss_ESP_Examples/blob/master/E06_ATTINY_EMONLIB
 
-The Current Sensor I use is SCT-013-000 and connecto to the PIN A1 of the Attiny using this scheme:
+The Current Sensor I use is SCT-013-000 and connecto to the Pin 2 (Analog Input 1) of the Attiny using this scheme:
 ![CT Current Sensor Connection](http://openenergymonitor.org/emon/sites/default/files/current.png)
 
 ​Where RVD = 10kohm and Burden is 220ohm.
 
 3.3v on vIn for Attiny is ok and does not affect to the meassure. I added a Activity led on pin 1 of Attiny, but this is optional.
 
-Serial TX from the Attiny is on Pin 4 and must be connected to the RX from ESP.
+Serial TX from the Attiny is on Pin 4 (Analog Input 2) and must be connected to the RX on ESP.
 
 Now on ESP we need to use for debug purposes the Serial1 (TX on GPIO2) and the Standard Serial Pins to receive data from Attiny, only the RX pin is used.  Note: This Serial1 only trasmit.
 
