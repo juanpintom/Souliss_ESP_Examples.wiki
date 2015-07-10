@@ -92,7 +92,7 @@ Serial TX from the Attiny is on Pin 4 (Analog Input 2) and must be connected to 
 
 Now on ESP we need to use for debug purposes the Serial1 (TX on GPIO2) and the Standard Serial Pins to receive data from Attiny, only the RX pin is used.  Note: This Serial1 only trasmit.
 
-Due the ESP GPIO2 must be connected to GND to load sketches and the RX must be released from the Attiny before load a sketch I added a jumper, I'll use the same jumper to connect both, with this solution we avoid possible problems when we are loading sketches to the ESP.
+Due the ESP GPIO0 must be connected to GND to load sketches and the RX must be released from the Attiny before load a sketch I added a jumper, I'll use the same jumper to connect both, with this solution we avoid possible problems when we are loading sketches to the ESP.
 
 And finally this is the example for ESP that reads the meassurement from attiny and push to Souliss
 
