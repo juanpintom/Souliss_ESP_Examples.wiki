@@ -3,7 +3,7 @@
 (Thank You Dario)
 This is the procedure from the Arduino/ESP8266 Github
 
-•Install Arduino 1.6.4 from the Arduino website.
+•Install Arduino 1.6.5 from the Arduino website.
 
 •Start Arduino and open Perferences window.
 
