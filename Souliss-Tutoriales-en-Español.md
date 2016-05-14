@@ -1,12 +1,12 @@
 # Souliss Tutoriales en Español
 
-## Indice
+## Indice:
     ### Basico:
-        #### Basico 1
-        #### Basico 2
+        Basico 1
+        Basico 2
     ### Avanzado:
-        #### Avanzado 1
-        #### Avanzado 2
+        Avanzado 1
+        Avanzado 2
 
 
 
